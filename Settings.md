@@ -31,7 +31,7 @@ To set a default, add an entry with empty (0) VID and PID and at the end of the 
 ### Enabled
 Whether the axis is enabled.
 
-### HidUsage
+### HID Usage
 Which “HID Usage” is assigned to this axis.
 
 ### Key
