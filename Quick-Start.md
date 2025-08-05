@@ -3,7 +3,7 @@ After installation, make sure the Plugin is enabled (Edit / Plugins) and go to â
 
 ![Quick start settings](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/Settings-Quickstart.png)
 
-Run your Project and type `showdedug enhancedrawinput` the console commandline. 
+Run your Project and type `showdedug enhancedrawinput` in the console commandline. 
 
 The game will now display information about the connected and recognized controllers.
 
