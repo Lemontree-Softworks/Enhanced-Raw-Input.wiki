@@ -10,7 +10,7 @@ Retrieves information about all recognized and currently connected devices.
 **Returns:**
 An array of “Enhanced Raw Input Device” structures.
 
-## Get Axis Info For Device
+## Get Axis Infos For Device
 ![Get Axis Info For Device](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/BP-GetAxisInforForDevice.png)
 
 Retrieves information about all axis for a specific devices.
