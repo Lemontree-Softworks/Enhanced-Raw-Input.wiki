@@ -1,0 +1,14 @@
+### Can I use “Enhanced Raw Input” simultaneously with other input plugins, e.g. XInput for Xbox controllers?
+Yes. To prevent controllers from being registered twice, you must enter the Xbox controller, for example, under [Excluded Controllers](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Settings#excluded-controllers) in the settings so that it is not processed by “Enhanced Raw Input.” 
+Alternatively, [Register All Devices](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Settings#register-all-devices) can be deactivated and only the controllers entered under [Device Configurations](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Settings#device-configurations) will be processed. However, no default configuration (Vendor ID and Product ID = 0) may be set.
+
+### I used the Blueprint functions [Get Connected Device Info](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#get-connected-device-infos) and [Get Device Info By User Id And Device Id](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#get-device-info-by-user-id-and-device-id), but I only get empty strings or the same cryptic value as for “Interface Name” in the fields ‘Manufacturer’, “Serial Number” or “Product Name”. Is this a bug?
+
+No. Unfortunately, some drivers do not provide values for this. For devices connected via Bluetooth, the Windows Bluetooth stack writes the interface name here for all values.
+
+### Epic's “Raw Input” offers up to 24 axes and 96 buttons, while “Enhanced Raw Input” offers only 8 axes but 128 buttons. Why the difference?
+Windows only supports 8 axes, 128 buttons, and 4 POVs. I am not aware of any joysticks/gamepads/etc. that support more axes under Windows. If anyone knows of such a device, please open an [Issue](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/issues).
+
+### Does “Enhanced Raw Input” also work with wireless controllers, e.g. those connected via Bluetooth?
+Yes, establishing and disconnecting a connection is also recognized correctly.
+
