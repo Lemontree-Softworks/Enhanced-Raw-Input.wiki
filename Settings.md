@@ -55,7 +55,7 @@ Whether the axis is enabled.
 ### Key
 Which key to emit the values from this Button to.
 
-### POV Settings
+## POV Settings
 ![POV Settings](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/Settings-POV.png)
 
 ### Enabled
