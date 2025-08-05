@@ -1,5 +1,3 @@
-# Blueprint Function Library
-
 Enhanced Raw Input provides a blueprint function library for retrieving advanced information about connected devices.
 
 ![BP Functions](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/BP-Functions.png)
