@@ -70,9 +70,9 @@ Which key to emit the values from this axis to.
 ### Axis Inverted
 Whether the value of the axis as supplied from the driver should be inverted.
 
-### OutputType
+### Output Type
 Output type of this axis: Raw: Values from HID driver, Gamepad: -1 to +1, Axis: 0 to + 1, POV: Centidegrees 1 - 36000 
 
-### AxisOffset
+### Axis Offset
 The amount to offset the axis value by to get the desired range (note that this offset is applied after the value has been inverted).
 	
