@@ -4,7 +4,7 @@
 
 ### Register All Devices
 When enabled, all connected HID joystick/gamepad devices are registered and handled, except those listed under “Excluded Controllers”.
-When not enabled, only devices with a valid vendor and product id, listed under “Device Configurations”, are handled. */
+When not enabled, only devices with a valid vendor and product id, listed under “Device Configurations”, are handled.
 
 ### Excluded Controllers
 Controllers specified here are not handled. 
