@@ -18,7 +18,7 @@ or an individual configuration with the vendor and product id of a specific cont
 If not activated, a default or individual configurations MUST be created.
 
 ### Revieve Controller Inputs In Background
-When enabled the application recieves always inputs from the controllers, even when window is in background. */
+When enabled the application recieves always inputs from the controllers, even when window is in background.
 
 ### Device Configurations
 
