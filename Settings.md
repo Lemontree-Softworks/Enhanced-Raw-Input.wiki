@@ -6,6 +6,14 @@
 When enabled, all connected HID joystick/gamepad devices are registered and handled, except those listed under “Excluded Controllers”.
 When not enabled, only devices with a valid vendor and product id, listed under “Device Configurations”, are handled.
 
+### Use Shared Device 
+When enabled, only one input device is registered in Unreal. 
+This means that all game controllers are recognized and used, but only ONE shared device is used in Unreal. Multiplayer is not supported when this option is enabled.
+Corresponds to the behavior of Epic's original “Raw Input” plugin. */
+Example:
+If not activated, the first device receives user ID 1 and device ID 1 and is used for player 1, the second device receives user ID 2 and device ID 2 and is used for player 2, etc.
+If activated, only one device with user ID 1 and device ID 2 is used and all inputs from all devices are handled via this device.
+
 ### Excluded Controllers
 Controllers specified here are not handled. 
 Only useful when "Register All Devices" is enabled and if certain devices are to be handled by another device-specific plugin, e.g. XInput or Dualshock devices.
