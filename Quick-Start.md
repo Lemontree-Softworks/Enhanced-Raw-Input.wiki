@@ -8,6 +8,7 @@ Run your Project and type `showdedug enhancedrawinput` in the console commandlin
 The game will now display information about the connected and recognized controllers.
 
 Now you can assign the axis/buttons/POVs under “Enhanced Raw Input” as usual using “Enhanced input” or the legacy input system.
+
 ![Key Mapping](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/Key-Mapping.png)
 
 
