@@ -11,8 +11,9 @@ When enabled, only one input device is registered in Unreal.
 This means that all game controllers are recognized and used, but only ONE shared device is used in Unreal. Multiplayer is not supported when this option is enabled.
 Corresponds to the behavior of Epic's original “Raw Input” plugin. 
 Example:
-If not activated, the first device receives user ID 1 and device ID 1 and is used for player 1, the second device receives user ID 2 and device ID 2 and is used for player 2, etc.
+If not activated, the first device receives user ID 0 and device ID 0 and is used for player 1, the second device receives user ID 1 and device ID 1 and is used for player 2, etc.
 If activated, only one device with user ID 1 and device ID 2 is used and all inputs from all devices are handled via this device.
+Please note that the ‘OnInputDeviceConnectionChanged’ event will not work in this case. You can use the helper class [Enhanced Raw Input Blueprint](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#enhanced-raw-input-blueprint-class) with the events [Device Connected](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#device-connected-handler) and [Device Disconnected](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#device-disconnected-handler) instead.
 
 ### Excluded Controllers
 Controllers specified here are not handled. 
