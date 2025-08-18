@@ -1,7 +1,7 @@
 After installation, make sure the Plugin is enabled (Edit / Plugins / Enhanced Raw Input) and go to “Edit / Project Settings / Plugins / Enhanced Raw Input” and make sure that “Register All Devices” and “Auto Assign Controllers” are enabled.
 “Excluded Controllers” and “Device Configurations” should be empty.
 
-![Quick start settings](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/Settings-Quickstart.png)
+![Quick start settings](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/Settings.png)
 
 Run your Project and type `showdedug enhancedrawinput` in the console commandline. 
 
