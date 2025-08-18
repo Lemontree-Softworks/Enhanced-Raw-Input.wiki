@@ -15,6 +15,8 @@ Yes, establishing and disconnecting a connection is also recognized correctly.
 ### I entered the vendor and product ID for my device as they appear in the Windows Device Manager. However, ‘Enhanced Raw Input’ does not recognise it. Why?
 
 The vendor and device ID must be entered in decimal format. Unfortunately, the Unreal Editor does not allow hexadecimal numbers in the settings.
-Some devices create a ‘virtual’ device with a different product ID for HID. The Xbox controller, for example, cannot use HID, only XInput. A virtual HID device with product ID 0x45e and product ID 0x2ff is, so to speak, connected in between. 
+Some devices create a ‘virtual’ device with a different product ID for HID. 
+
+The Xbox controller, for example, cannot use HID, only XInput. A virtual HID device with vendor ID 0x45e (1118) and product ID 0x2ff (767) is, so to speak, connected in between. 
 The correct IDs can be displayed using the console command `showdebug enhancedrawinput` and the enabled setting [Register All Devices](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Settings#register-all-devices).
 
