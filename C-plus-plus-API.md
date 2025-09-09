@@ -43,7 +43,7 @@ if (EnhancedRawInputWindows)
 
 		for (auto& Pov : Device.PoVs)
 		{
-			if (!Pov.bIsEnabled && !Pov.bHasChanged)
+			if (!Pov.bIsEnabled)
 			{
 				continue;
 			}
@@ -55,7 +55,7 @@ if (EnhancedRawInputWindows)
 
 			for (int32 i = 0; i < MaxHidPovSwitches; i++)
 			{
-				if (!Pov.HasButtonValue(i) && Pov.bHasChanged)
+				if (!Pov.HasButtonValue(i))
 				{
 					UE_LOG(LogTemp, Display, TEXT("POV Button %i: %s - Pressed: %s"), i, *Pov.ButtonKeyNames[i].ToString(), Pov.ButtonStates[i] ? TEXT("Yes") : TEXT("No"));           
 				}
