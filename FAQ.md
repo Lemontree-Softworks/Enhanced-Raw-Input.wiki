@@ -1,6 +1,7 @@
 ### Can I use “Enhanced Raw Input” simultaneously with other input plugins, e.g. XInput for Xbox controllers?
 Yes. To prevent controllers from being registered twice, you must enter the Xbox controller, for example, under [Excluded Controllers](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Settings#excluded-controllers) in the settings so that it is not processed by “Enhanced Raw Input.” 
 Alternatively, [Register All Devices](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Settings#register-all-devices) can be deactivated and only the controllers entered under [Device Configurations](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Settings#device-configurations) will be processed. However, no default configuration (Vendor ID and Product ID = 0) may be set.
+If all inputs are to run via ‘Enhanced Raw Input’, all other ‘Input Device’ plugins should be deactivated, especially XIput and Dualshock.       
 
 ### I used the Blueprint functions [Get Connected Device Info](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#get-connected-device-infos) and [Get Device Info By User Id And Device Id](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#get-device-info-by-user-id-and-device-id), but I only get empty strings or the same cryptic value as for “Interface Name” in the fields "Manufacturer", “Serial Number” or “Product Name”. Is this a bug?
 
