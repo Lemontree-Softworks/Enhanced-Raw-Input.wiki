@@ -6,9 +6,6 @@
 When enabled, all connected HID joystick/gamepad devices are registered and handled, except those listed under “Excluded Controllers”.
 When not enabled, only devices with a valid vendor and product id, listed under “Device Configurations”, are handled.
 
-If activated, only one device with user ID 1 and device ID 2 is used and all inputs from all devices are handled via this device.
-Please note that the ‘OnInputDeviceConnectionChanged’ event will not work in this case. You can use the helper class [Enhanced Raw Input Blueprint](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#enhanced-raw-input-blueprint-class) with the events [Device Connected](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#device-connected-handler) and [Device Disconnected](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/wiki/Blueprint-Function-Library#device-disconnected-handler) instead.
-
 ### Controller Mode
 #### Standard
 If activated, the first device receives user ID 0 and device ID 0 and is used for player 1, the second device receives user ID 1 and device ID 1 and is used for player 2, etc.
