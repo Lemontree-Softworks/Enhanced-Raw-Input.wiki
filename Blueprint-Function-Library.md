@@ -58,6 +58,21 @@ Is Active - Whether or not the device is active and processed
 **Retruns:**
 True if "Interface Name" specifies a valid, detected device.
 
+## Set Multi Controller Id
+
+‘Set Multi Device mode’ must be activated in the settings.
+
+![Set Multi Device Idt](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/BP-SetMultoControllerId.png)
+
+Assigns a specific device to the corresponding controller (Enhanced Raw Input Device [id]). 0 based. 
+
+**Returns:** ‘True’ if the id was successfully set
+
+**Arguments:**
+
+Interface Name - Retrieved from “Enhanced Raw Input Device” structure.
+
+Id: 0 based ID
 
 ## Get Enhanced Raw Input Blueprint
 ![Get Enhanced Raw Input Blueprint](https://github.com/Lemontree-Softworks/Enhanced-Raw-Input/blob/main/images/GetEnhancedRawInputBlueprint.png)
